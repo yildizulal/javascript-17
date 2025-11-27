@@ -1,0 +1,66 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.container {
+    max-width: 500px;
+    margin-inline: auto;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 1.5rem;
+    border-radius: 1.5rem;
+}
+
+.gameTitle {
+    border-radius: 1.5rem 1.5rem 0 0;
+    width: 100%;
+    background-color: #850E35;
+    color: #fff;
+    padding: 2rem;
+}
+
+.playerContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.icon,
+.resetContainer {
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+#player {
+    color: #EE6983;
+}
+
+#computer {
+    color: #850E35;
+}
+
+.resultText {
+    padding: 1rem;
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 1.25rem;
+}
+
+.selected {
+    color: black !important;
+}
